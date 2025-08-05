@@ -3,27 +3,49 @@
 // =====================
 
 // a) Declarar una variable con el nombre de una empresa y mostrarla por consola.
+using System.Numerics;
+using System.Timers;
 
+string nombreEmpresa = "sidney";
 // b) Declarar una variable con la cantidad de empleados y mostrarla por consola.
-
-// c) Declarar una variable decimal con el ingreso mensual estimado.
-
+int cantidadEmpleados = 30;
+// c) Declara
+// r una variable decimal con el ingreso mensual estimado.
+float ingresos = 20.50F;
 // d) Mostrar por consola un mensaje que diga el nombre de la empresa, cantidad e empleados e ingreso.
 
+Console.WriteLine($"el nombre de la empresa es {nombreEmpresa} la cantidad de empleados es {cantidadEmpleados} y los ingresos son {ingresos}");
 
 // ==============
 // 2. Operadores
 // ==============
 
 // a) Declarar dos precios de productos y calcular el total de los dos con IVA.
+int producto1 = 20;
+int producto2 = 40;
+float IVA = 21;
+float total = (producto1 + producto2) / IVA;
+Console.WriteLine(total);
 
 // b) En base a la siguiente variable -> int ingresoAnual = 1500;
 //    Hacer otra variable que represente el ingreso mensual y mostrarla por consola.
+int ingresoAnual = 1500;
+
+int ingresoMensual = ingresoAnual / 12;
+
+Console.WriteLine(ingresoMensual);
 
 // c) Crear una variable que represente si el ingreso anual es mayor a 1000 o no.
 
+bool ingresoMayor = ingresoAnual > 1000;
+
+Console.WriteLine(ingresoMayor);
 // d) Calcular cuánto gana una empresa por mes si su ingreso anual es 1500
 //    y tiene que pagar 12% de impuestos al estado.
+float impuesto = 12;
+
+float totalAnual = ingresoAnual / impuesto;
+Console.WriteLine(totalAnual);
 
 
 // ==========================
